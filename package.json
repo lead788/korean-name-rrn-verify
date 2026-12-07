@@ -1,0 +1,52 @@
+{
+  "name": "korean-name-rrn-verify",
+  "version": "1.0.0",
+  "description": "이름과 주민등록번호가 일치하는지 확인하는 실명 확인 Node.js 라이브러리 | Check that a name matches a Korean resident registration number.",
+  "keywords": [
+    "korean",
+    "korea",
+    "real-name",
+    "name-verification",
+    "identity-verification",
+    "kyc",
+    "실명확인",
+    "실명인증",
+    "주민번호확인",
+    "이름주민번호일치",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/name_rrn_auth?utm_source=npm&utm_medium=lib&utm_campaign=korean-name-rrn-verify",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-name-rrn-verify.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-name-rrn-verify/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
