@@ -1,6 +1,6 @@
 {
   "name": "korean-name-rrn-verify",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "이름과 주민등록번호가 일치하는지 확인하는 실명 확인 Node.js 라이브러리 | Check that a name matches a Korean resident registration number.",
   "keywords": [
     "korean",
